@@ -1,3 +1,5 @@
 print("meow")
 print("hi jss")
 print("completed")
+print("fsd lab")
+print("monday")
